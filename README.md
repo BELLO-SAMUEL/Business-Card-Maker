@@ -2,7 +2,7 @@
 
 A modern, dark-themed web app that lets you design and download a professional business card in seconds. No backend and no sign-up. Just fill in your details and download.
 
-🔗 **Live demo:** https://bello-samuel.github.io/Business-Card-Maker/
+🔗 **Live demo:** https://BELLO-SAMUEL.github.io/Business-Card-Maker/
 
 ## ✨ Features
 
