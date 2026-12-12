@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Card Maker</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- RIGHT: the app -->
+  <main class="app-side">
+    <header class="app-head">
+      <div class="head-icon"><i class="fa-solid fa-id-card-clip"></i></div>
+      <h1>Business Card Maker</h1>
+    </header>
+
+    <section class="panel form">
+      <div class="field"><i class="fa-solid fa-user"></i><input id="name" value="SammyDevX" placeholder="Full Name" autocomplete="off"></div>
+      <div class="field"><i class="fa-solid fa-briefcase"></i><input id="title" value="Cyber Security Specialist" placeholder="Job Title" autocomplete="off"></div>
+      <div class="field"><i class="fa-solid fa-building"></i><input id="company" value="Tech Solutions Ltd." placeholder="Company" autocomplete="off"></div>
+      <div class="field"><i class="fa-solid fa-phone"></i><input id="phone" value="+234 913 734 9200" placeholder="Phone" autocomplete="off"></div>
+      <div class="field"><i class="fa-solid fa-envelope"></i><input id="email" value="bellosamueladeiza.333@gmail.com" placeholder="Email" autocomplete="off"></div>
+      <div class="field"><i class="fa-solid fa-globe"></i><input id="website" value="htpp://Sammy.freedev.app" placeholder="Website" autocomplete="off"></div>
+
+      <div class="photo-box">
+        <div class="photo ring"><img id="formPhoto" alt="Profile photo"></div>
+        <label class="btn-photo"><i class="fa-solid fa-camera"></i> Change Photo
+          <input type="file" id="photoInput" accept="image/*" hidden>
+        </label>
+      </div>
+    </section>
+
+    <section class="options">
+      <div class="panel opt">
+        <h3>Theme Colour</h3>
+        <div class="swatches" id="swatches">
+          <button class="sw active" data-theme="green" style="--c:#00e676" aria-label="Green"></button>
+          <button class="sw" data-theme="gold" style="--c:#f5b82e" aria-label="Gold"></button>
+          <button class="sw" data-theme="purple" style="--c:#8a3ffc" aria-label="Purple"></button>
+          <button class="sw" data-theme="black" style="--c:#0b0f0d" aria-label="Black"></button>
+          <button class="sw" data-theme="silver" style="--c:#c9d1d9" aria-label="Silver"></button>
+        </div>
+      </div>
+      <div class="panel opt">
+        <h3>Layout Style</h3>
+        <div class="layouts" id="layouts">
+          <button class="lay active" data-layout="1" aria-label="Layout 1"><i class="fa-regular fa-address-card"></i></button>
+          <button class="lay" data-layout="2" aria-label="Layout 2"><i class="fa-solid fa-align-left"></i></button>
+          <button class="lay" data-layout="3" aria-label="Layout 3"><i class="fa-regular fa-circle-user"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <div class="card-wrap"><div id="card" class="card l1"></div></div>
+
+    <button id="downloadBtn" class="download"><i class="fa-solid fa-download"></i> Download Business Card</button>
+  </main>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
